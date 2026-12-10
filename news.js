@@ -511,7 +511,7 @@ window.NEWS_ARCHIVE = [
   },
   {
     id: "d8-3",
-    category: "science",
+    category:"science",
     sectionLabel: "SCIENCE & TECH • NASA ROMAN",
     pageRef: "B2",
     headline: "NASA Releases First Panoramic Images From Nancy Grace Roman Space Telescope",

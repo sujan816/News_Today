@@ -51,7 +51,7 @@ function photoTag(src, alt, cls) {
   return `<img src="${src}" alt="${alt.replace(/"/g, "&quot;")}" class="bw-photo ${cls}" onerror="this.onerror=null;this.src='${fb}';" />`;
 }
 
-function goToDay(targetDay, direction = "none") {
+function goToDay(targetDay, direction = "none") { 
   if (targetDay < 1 || targetDay > 10 || targetDay === currentDay) return;
   currentDay = targetDay;
   searchQuery = "";
