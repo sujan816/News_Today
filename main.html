@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News Today — 1990s Broadsheet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,400;1,700&family=UnifrakturMaguntia&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="desk-layout">
+    <div id="leftGutter" class="side-gutter" aria-label="Previous Day"></div>
+
+    <div id="paperSheet" class="paper-sheet">
+      <header class="masthead-wrap">
+        <div class="masthead-top">
+          <div class="ear-box">
+            <div class="ear-title">1990s ARCHIVE EDITION</div>
+            <p id="editionVolume">VOL. XXXVI — NO. 344</p>
+            <p>DEC, 2026</p>
+            <p class="price-tag">PRICE: 50 CENTS / RS. 10</p>
+          </div>
+
+          <div class="masthead-center">
+            <h1 id="brandHome" class="masthead-title">News Today</h1>
+            <div class="motto-bottom">DAILY BROADSHEET • NATIONAL, WORLD, BUSINESS, SCIENCE, OPINION &amp; SPORTS</div>
+          </div>
+
+          <div class="ear-spacer" aria-hidden="true"></div>
+        </div>
+
+        
+        <div id="mainNewsBar" class="main-news-bar" role="button" tabindex="0"></div>
+
+        <div class="dateline-bar">
+          <span id="datelineText">THURSDAY, DECEMBER 10, 2026</span>
+          <span class="dateline-edition">LATE CITY &amp; INTERNATIONAL EDITION</span>
+        </div>
+
+        <nav class="section-nav" aria-label="Newspaper Sections">
+          <ul id="sectionTabs">
+            <li><button class="tab-btn active" data-cat="all">ALL SECTIONS</button></li>
+            <li><button class="tab-btn" data-cat="nepal">NATIONAL</button></li>
+            <li><button class="tab-btn" data-cat="world">WORLD</button></li>
+            <li><button class="tab-btn" data-cat="business">BUSINESS</button></li>
+            <li><button class="tab-btn" data-cat="science">SCIENCE &amp; TECH</button></li>
+            <li><button class="tab-btn" data-cat="opinion">OPINION</button></li>
+            <li><button class="tab-btn" data-cat="sports">SPORTS</button></li>
+            <li><button class="tab-btn" data-cat="culture">ARTS &amp; CULTURE</button></li>
+            <li><button class="tab-btn" data-cat="lifestyle">LIFESTYLE &amp; HEALTH</button></li>
+          </ul>
+
+          <div class="archive-search">
+            <input
+              type="text"
+              id="searchInput"
+              autocomplete="off"
+              placeholder="Search Dec 1–10..."
+              aria-label="Search articles"
+            />
+          </div>
+        </nav>
+      </header>
+
+      <div id="filterNotice" class="filter-notice hidden">
+        <span id="filterLabel"></span>
+        <button id="resetAllBtn" class="retro-link-btn">[SHOW ALL SECTIONS]</button>
+      </div>
+
+      <main id="dayViewport" class="newspaper-main"></main>
+
+      <footer class="paper-footer">
+        <div class="footer-rule"></div>
+        <div class="footer-day-switch">
+          <span>NEWS TODAY </span>
+          <button id="scrollTopBtn" class="retro-btn">↑ BACK TO TOP OF EDITION</button>
+        </div>
+      </footer>
+    </div>
+
+    <div id="rightGutter" class="side-gutter" aria-label="Next Day"></div>
+  </div>
+
+  <div id="clippingModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="clipHeadline">
+    <div class="modal-paper">
+      <div class="modal-header-bar">
+        <span id="clipKicker" class="clip-kicker">FRONT PAGE</span>
+        <button id="clipCloseBtn" class="retro-btn">CLOSE [X]</button>
+      </div>
+      <h2 id="clipHeadline" class="clip-headline"></h2>
+      <div id="clipMeta" class="clip-meta"></div>
+      <figure class="clip-figure">
+        <img id="clipImage" src="" alt="" />
+        <figcaption id="clipCaption"></figcaption>
+      </figure>
+      <div id="clipBody" class="clip-body"></div>
+      <div id="clipSource" class="clip-source"></div>
+    </div>
+  </div>
+
+  <script src="news.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
